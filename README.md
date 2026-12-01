@@ -14,6 +14,10 @@ AgentKB 是一个轻量 RAG 知识库问答系统，实现临时文档索引、�
 - 模型服务异常时前端显示自动重试和友好降级，不暴露技术错误。
 - 对话结束后生成摘要，摘要按 24 小时生命周期保存。
 
+## 在线演示
+
+- 线上实测站点：[https://nuboai.xyz](https://nuboai.xyz)（[自助检索诊断试用](https://nuboai.xyz/start) · [服务与定价](https://nuboai.xyz/pricing)）
+
 ## 架构亮点
 
 - **前端**：React + Vite + TypeScript，三栏工作台布局。
